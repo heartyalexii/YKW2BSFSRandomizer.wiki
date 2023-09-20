@@ -1,6 +1,6 @@
 How to Randomize Yo-kai Watch 2 BSFS
 
-First, Download (Tinifan’s XFSAManger)[https://github.com/Tiniifan/XFSAManager] and dump your RomFS using your preferred method
+First, Download [Tinifan’s XFSAManger(https://github.com/Tiniifan/XFSAManager)] and dump your RomFS using your preferred method
 
 1.Put aside your language .fa  
 
